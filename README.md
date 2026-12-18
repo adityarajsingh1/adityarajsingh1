@@ -50,7 +50,7 @@ Fourteen finished projects so far, roughly from the biggest to where it all star
 | [model-face-off](https://github.com/adityarajsingh1/model-face-off) | Ask Claude, GPT and Gemini the same question and compare answers, speed and token usage side by side. |
 | [terminal-chat](https://github.com/adityarajsingh1/terminal-chat) | A small terminal chatbot for Claude, OpenAI, Gemini or a local model. Where this whole series started. |
 
-**🚧 Building next (December 2026 to January 2027)**
+**🚧 Building next**
 
 | Project | What it will be |
 |---|---|
