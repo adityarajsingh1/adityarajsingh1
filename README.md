@@ -14,7 +14,7 @@ I enjoy deep work, keep learning, and work best in a team that iterates quickly.
 
 ## 🤖 What I've been building
 
-Fourteen projects so far, roughly from the biggest to where it all started.
+Fourteen finished projects so far, roughly from the biggest to where it all started, and three more on the way.
 
 **LLM systems in production**
 
@@ -49,6 +49,14 @@ Fourteen projects so far, roughly from the biggest to where it all started.
 | [local-cloud-assistant](https://github.com/adityarajsingh1/local-cloud-assistant) | A Streamlit chat app that switches between a local Ollama model and Claude or GPT, even mid-conversation. |
 | [model-face-off](https://github.com/adityarajsingh1/model-face-off) | Ask Claude, GPT and Gemini the same question and compare answers, speed and token usage side by side. |
 | [terminal-chat](https://github.com/adityarajsingh1/terminal-chat) | A small terminal chatbot for Claude, OpenAI, Gemini or a local model. Where this whole series started. |
+
+**🚧 Building next (December 2026 to January 2027)**
+
+| Project | What it will be |
+|---|---|
+| [semantic-cache](https://github.com/adityarajsingh1/semantic-cache) | A cache in front of any LLM that recognises questions meaning the same thing in different words, serves the saved answer, and measures what that really saves in hit rate, wrong hits, latency and cost. |
+| [llm-judge-bias](https://github.com/adityarajsingh1/llm-judge-bias) | A toolkit for running LLM-as-a-judge and testing judges for position, length and self-preference bias before trusting their scores, plus mitigations with before and after numbers. |
+| [rag-security-eval](https://github.com/adityarajsingh1/rag-security-eval) | Attacks a RAG app with prompt injection, poisoned documents and data exfiltration, measures how many succeed, then adds defences and measures again. |
 
 ---
 
